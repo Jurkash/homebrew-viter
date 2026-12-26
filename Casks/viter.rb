@@ -1,6 +1,6 @@
 cask "viter" do
-  version "1.1.9"
-  sha256 "f9c9ebedcede134c0cc85360e72a9ed6e08876541c56648319192e53e4867512"
+  version "1.1.10"
+  sha256 "645a0aaaffcce85f2399125eac16cae8bd20d0bdbf955e00424cedddfc4cbc22"
 
   url "https://github.com/Jurkash/homebrew-viter/releases/download/v#{version}/Viter-v#{version}.dmg"
   name "Viter"
